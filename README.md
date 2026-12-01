@@ -1,7 +1,7 @@
 # Hi, I'm Stave 👋
 
 Master's student in the MVA program at ENS Paris-Saclay.
-I'm interested in optimization and in probabilistic and generative models, and this is where I experiment with them.
+I'm interested in Optimization and in Probabilistic and Generative Models, and this is where I experiment with them.
 
 [LinkedIn](https://www.linkedin.com/in/stave-icnel-dany-osias/) · [Kaggle](https://www.kaggle.com/staveosias)
 
