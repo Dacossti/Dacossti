@@ -21,7 +21,7 @@ I'm interested in Optimization and in Probabilistic and Generative Models, and t
 </p>
 
 - Showed that, on a finite dataset, the denoising score matching objective is minimised by the score of a Gaussian kernel density estimate, which memorises the training data.
-- Showed that trained networks do not reach this minimiser and are **5.7 more accurate** against the true score.
+- Showed that trained networks do not reach this minimiser and are **5.7x more accurate** against the true score.
 - Compared annealed Langevin dynamics and reverse diffusion samplers on a Gaussian mixture with exact scores, then on handwritten digits.
 
 [Explore the repository →](https://github.com/Dacossti/Denoising-Score-Matching-and-Diffusion-Models)
