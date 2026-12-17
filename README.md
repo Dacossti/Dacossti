@@ -17,7 +17,7 @@ I'm interested in Optimization and in Probabilistic and Generative Models, and t
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
 <p align="center">
-  <a href="dsm_poster.png"><img src="dsm_poster.png" width="600"></a>
+  <a href="https://github.com/Dacossti/Denoising-Score-Matching-and-Diffusion-Models/blob/main/poster/poster.pdf"><img src="https://raw.githubusercontent.com/Dacossti/Denoising-Score-Matching-and-Diffusion-Models/main/poster/poster.png" width="600"></a>
 </p>
 
 - Showed that, on a finite dataset, the denoising score matching objective is minimised by the score of a Gaussian kernel density estimate, which memorises the training data.
